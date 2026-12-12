@@ -62,13 +62,13 @@
   width: 46px;
   height: 46px;
   display: inline-block;
-  animation: progress-circular-rotate 1.8s linear infinite;
+  animation: progress-circular-rotate 2s linear infinite;
 }
 
 .progress-circular-path {
   stroke: var(--primary);
   stroke-linecap: unset;
-  animation: progress-circular-dash 1.4s ease-in-out infinite;
+  animation: progress-circular-dash 1.65s ease-in-out infinite;
 }
 
 @keyframes progress-circular-rotate {
