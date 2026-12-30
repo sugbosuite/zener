@@ -436,14 +436,14 @@ thead {
   background-color: var(--card-adaptive);
   color: var(--title-adaptive);
   text-align: left;
-  border: 0.1px solid var(--line-adaptive);
+  border: 0.1px solid var(--border-adaptive);
 }
 
 tbody tr:nth-child(odd),
 tbody tr:nth-child(even) {
   background-color: var(--card-adaptive);
   color: var(--description-adaptive);
-  border: 0.1px solid var(--line-adaptive);
+  border: 0.1px solid var(--border-adaptive);
   transition: 0.2s;
 }
 
@@ -503,7 +503,7 @@ summary {
 details {
   padding: 0.8rem 1rem;
   background-color: var(--card-adaptive);
-  border-bottom: 1px solid var(--line-adaptive);
+  border-bottom: 1px solid var(--border-adaptive);
   cursor: default;
 }
 
